@@ -117,6 +117,25 @@ export default function Landing() {
         </div>
       </section>
 
+
+      {/* Google Form Section */}
+      <section className='px-4 pb-12'>
+        <div className='max-w-md mx-auto'>
+          <div className='bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100'>
+            <iframe 
+              src='https://docs.google.com/forms/d/e/1FAIpQLSdQj1T_C9QXnh-cMYf1F-kMb5M08aUBt2oUSTVFNwu9t5zD0g/viewform?embedded=true' 
+              width='100%' 
+              height='1355' 
+              frameBorder='0' 
+              marginHeight='0' 
+              marginWidth='0'
+            >
+              Loading…
+            </iframe>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
       <SiteFooter onReviewsClick={() => setReviewsOpen(true)} />
       
